@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large data artifacts
+data/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.npy
+*.npz
+
+# Logs and experiment outputs
+runs/
+logs/
+checkpoints/
+wandb/
+events.out.tfevents*
+
+# Temporary
+*.tmp
+*.log
+Untitled

@@ -1,0 +1,4 @@
+feature_path,label
+data/CUB_200_2011/offline_features/train/001.Black_footed_Albatross/Black_Footed_Albatross_0001_795111.pt,0
+data/CUB_200_2011/offline_features/train/001.Black_footed_Albatross/Black_Footed_Albatross_0002_55.npy,0
+data/CUB_200_2011/offline_features/train/002.Laysan_Albatross/Laysan_Albatross_0001_545.pt,1
